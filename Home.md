@@ -1,3 +1,3 @@
 Welcome to the SysML-Screenshots wiki!
 
-![](http://i.imgur.com/wTCjlzV.png)
+![Hatchery main block diagram](http://i.imgur.com/wTCjlzV.png)
