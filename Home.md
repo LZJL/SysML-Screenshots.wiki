@@ -1,3 +1,3 @@
 Welcome to the SysML-Screenshots wiki!
 
-![](http://imgur.com/wTCjlzV)
+![](http://i.imgur.com/wTCjlzV.png)
