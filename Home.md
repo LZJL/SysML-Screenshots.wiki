@@ -14,3 +14,10 @@ A parametric diagram detailing the parameters of the process:
 
 A user diagram including tokens:
 ![](http://i.imgur.com/YKnMtUb.png)
+
+An additional user diagram which includes physical access:
+![](http://i.imgur.com/6DjkLTi.png)
+
+An initial block diagram of the brewery:
+![](http://i.imgur.com/yJsSjqh.png)
+
