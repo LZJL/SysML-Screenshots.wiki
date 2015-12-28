@@ -4,7 +4,7 @@ The main block diagram of the hatchery:
 ![](http://i.imgur.com/wTCjlzV.png)
 
 A block diagram of an incubator and its components:
-![](http://i.imgur.com/WcrCJWp.png)
+![](http://i.imgur.com/cleU5wf.png)
 
 An internal block diagram of an incubator HMI:
 ![](http://i.imgur.com/vqWAl9O.png)
