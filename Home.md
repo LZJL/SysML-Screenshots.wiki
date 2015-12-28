@@ -1,3 +1,16 @@
-Welcome to the SysML-Screenshots wiki!
+Some screenshots of SysML diagrams:
 
-![Hatchery main block diagram](http://i.imgur.com/wTCjlzV.png)
+The main block diagram of the hatchery:
+![](http://i.imgur.com/wTCjlzV.png)
+
+A block diagram of an incubator and its components:
+![](http://i.imgur.com/WcrCJWp.png)
+
+An internal block diagram of an incubator HMI:
+![](http://i.imgur.com/vqWAl9O.png)
+
+A parametric diagram detailing the parameters of the process:
+![](http://i.imgur.com/6Pnnlpb.png)
+
+A user diagram including tokens:
+![](http://i.imgur.com/YKnMtUb.png)
